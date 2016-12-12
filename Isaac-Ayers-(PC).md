@@ -1,0 +1,9 @@
+## Crazy Spinner Who Steals
+
+## Background
+
+Isaac is a former member of the underground anarchist group The Weathermen, creating and leading a new incarnation of the leftist terrorist group some time in the 1980s. He has spent several decades in hiding after being put on the FBI Most Wanted list. Much of that time he has spent living on the on the outskirts of the rainforests of Oregon as recluse and practicing habitual hallucinogenic drug use. The drugs are most likely the remainder of a large heist of a government research facility studying the effects of LSD that Ayers was thought to have taken part in. It in unclear whether the LSD Ayers was in possession of retained its potency over the last few decades, as it would depend on being stored in a cool, dry environment out of the sun, but one way or another, he has experienced hundreds of visions over the years.
+
+## Joining the Estate
+
+Somewhere outside of a small Oregon town on the edge of a rainforest, Isaac Ayers had been living a somewhat remote, reclusive life. After years of activity on several conspiracy theory message boards, he drew the attention of the Estate when it became clear that he had most likely glimpse some truth about the Strange. He was visited by Priyanka Chakrabarti, a supervising officer of the Estate, who arrived to find his home surrounded by surveillance equipment. Though Ayers initially greeted Chakrabarti at the door with a shotgun and a skeptical tone, he became more at ease when she assured him she was not with any government organization. She offered the Estate's aid in sheltering him from the FBI if he would come work for them in Seattle.
