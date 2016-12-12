@@ -1,4 +1,4 @@
-## Crazy Spinner Who Steals
+# Crazy Spinner Who Steals
 
 ## Background
 
