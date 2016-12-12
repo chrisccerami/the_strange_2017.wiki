@@ -1,0 +1,1 @@
+As the Lead Operative of the Estate, Katherine Manners is responsible for all field activity of agents of the Estate at a high level. She is one of several Leads/Chiefs at the Estate, and serves as the top authority for agents with regards to their duties.
