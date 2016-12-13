@@ -1,9 +1,10 @@
-# Vector Who Looks for Trouble
+# Resilient Vector Who Looks for Trouble
 
 ## Background
 
+Born Samuel Jay Jones, Sammy is just a city boy born and raised in South Detroit. He went to an okay high school, where he wasn't unpopular but had a talent for getting into fights that weren't his business. It lead him to training and working out - a place where Sammy excelled. Never super social being physical allowed him to feel outstanding in ways other things didn't. In his free time he'd have rather hung out with his younger siblings than get up to shenanigans. By age 18 he'd have loved to go to university but he didn't have the grades and his family didn't have the money.  Post-grad he worked as an EMT and continued to try to work out his frustrations but the more time he spent the more he felt restless, out of place and unhappy. On his 20th birthday Sammy decided he had to do SOMETHING and started looking into other options for his future which, eventually, lead him to the Estate.
 
 
 ## Joining the Estate
 
-Sammy had planned to join the military in order to pay for their education. This led Sammy to a recruitment office one day, where a recruiter asked them a series of seemingly normal questions about their life, their experiences, political stances, religious beliefs, etc. During the course of the interview, the questions began getting stranger and more abstract. What Sammy had assumed was a set of questions meant to determine their mental state was actually a plant for the Estate, looking for quickened individuals that could be an asset to their organization. Sammy was made an offer to join the secretive organization with a full-time salary and a chance to develop their already impressive abilities.
+Sammy was planning to join the military in order to pay for his education. This led Sammy to a recruitment office one day, where a recruiter asked him a series of seemingly normal questions about his life, experiences, political stances, religious beliefs, etc. During the course of the interview, the questions began getting stranger and more abstract. What Sammy had assumed was a set of questions meant to determine his mental state was actually a plant for the Estate, looking for quickened individuals that could be an asset to their organization. Sammy was made an offer to join the secretive organization and for training to develop his natural abilities. He took the offer on the spot.
