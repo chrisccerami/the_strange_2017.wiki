@@ -1,0 +1,1 @@
+Tommy Small-Time is a minor merchant of cyphers in a dense area of the Glimmering Market of Crow Hollow. Seemingly always down on his luck, Tommy often comes across as desperate to potential customers.
