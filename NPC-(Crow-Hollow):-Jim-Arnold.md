@@ -1,0 +1,1 @@
+Jim is a friendly face in Crow Hollow who is often the first person to greet newcomers to the recursion. He runs a KroKay table on the edge of the Glimmering Market where players gamble in Crow Cown, sometimes as a hobby and sometimes as a profession. While not everyone in Crow Hollow gambles, most people have met Jim for one reason or another.
