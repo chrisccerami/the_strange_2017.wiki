@@ -1,0 +1,1 @@
+Ferric Flatley runs one of the largest shops in Crow Hollow's Glimmering Market and deals in high quality and rare cyphers, some of which he has apparently been buying from a rogue Estate agent. Like almost all merchants in the Glimmering Market, he is under the "protection" of a family of the Beak Mafia, specifically that of Don Wyclef.
