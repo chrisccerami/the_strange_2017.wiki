@@ -1,0 +1,1 @@
+Tom Mallard was an agent of the Estate until the newest group of recruits exposed him as a cypher smuggler and traitor. He had been stealing equipment from the Estate to sell in Crow Hollow and other recursions, but his ultimate motives aren't yet known. He has since been blacklisted by the Estate, and a team is being sent to track him down and discover what he's up to.
