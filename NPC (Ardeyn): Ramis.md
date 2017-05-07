@@ -1,0 +1,3 @@
+Ramis is a quickened individual native to Ardeyn, who was working for several years as an undercover operative of the Estate. She ran the Lambsblood Tap, a tavern in the village of Shalmarn, which kept her in ready supply of useful information about the goings-on around Ardeyn. She first met the agents when they translated to Ardeyn while tracking Tom Mallard and agreed to help them navigate the ruins beneath Shalmarn, where Mallard was likely located.
+
+Inside the ruins, however, Ramis quickly betrayed them and revealed that she had gone rogue and was working with Mallard. While Tom Mallard was killed by the agents, Ramis was sent to another recursion by one of Isaac's cyphers during their fight. Her current whereabouts are unknown.

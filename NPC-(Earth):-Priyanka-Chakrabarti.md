@@ -1,1 +1,0 @@
-Priyanka Chakrabarti is the Supervising Officer of Field Team Beta, and works directly under Lead Operative Manners. She serves as the main point of contact for her team, offering support and assignments as well as briefing and debriefing them. She personally recruited both Isaac Ayers and Drew Ashling to join the Estate.

@@ -1,0 +1,1 @@
+Charlie is the ambassador to Earth for the Grey aliens who now control the recursion of New York Grey. He is a very friendly Grey who seems to be very eager to help the agents during their stay in New York City.
