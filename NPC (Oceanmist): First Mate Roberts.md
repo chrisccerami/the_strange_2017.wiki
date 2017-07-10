@@ -1,0 +1,1 @@
+First Mate Roberts is the second in command of the ship pirated by Calamity Kelly. He doesn't seem to be particularly bright, seeking input from the captain on nearly all matters, but he does seem to be loyal to Calamity, which she values highly.

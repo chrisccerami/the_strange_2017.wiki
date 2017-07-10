@@ -1,0 +1,1 @@
+Calamity Kelly is a pirate Captain of the Oceanmist recursion, who runs a ship of stupid but loyal men in privateering and plundering. She first encountered the agents when Duncan opened an inapposite gate to Oceanmist from New York Grey during his show, "Mirrors: A Tale of What If".
