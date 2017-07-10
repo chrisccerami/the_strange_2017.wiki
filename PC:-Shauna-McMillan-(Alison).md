@@ -19,9 +19,9 @@ Even though she asserted herself as the leader of their 5 person operation (even
 
 | Ability Name  | Description |
 | ------------- | ------------- |
-| <ul><li>Fast Talk</li><li>(Twist)</li></ul>  | Convince a creature to take a reasonable action  |
-| <ul><li>Erase Memories</li><li>(Twist)</li></ul>  | Erase up to the last 5 minutes of memory  |
-| <ul><li>Escape</li><li>(Twist)</li></ul> | Break restraints, slip through bars, break grip of creature grappling me |
-| <ul><li>Question the Spirits</li><li>(Ardeyn Ability)</li></ul> | Call a dead spirit and convince it to answer 3 questions |
-| <ul><li>Spirit Accomplice</li><li>(Ardeyn Ability)</li></ul> | A level 3 undead spirit accompanies me and follows directions.  Incorporeal unless I spend Intellect points |
-| <ul><li>Disguise</li><li>(Grey NY Ability)</li></ul> | Can alter voice, hair, mannerisms to look like someone else |
+| Fast Talk<br>(Twist)  | Convince a creature to take a reasonable action  |
+| Erase Memories<br>(Twist)  | Erase up to the last 5 minutes of memory  |
+| Escape<br>(Twist) | Break restraints, slip through bars, break grip of creature grappling me |
+| Question the Spirits<br>(Ardeyn Ability) | Call a dead spirit and convince it to answer 3 questions |
+| Spirit Accomplice<br>(Ardeyn Ability) | A level 3 undead spirit accompanies me and follows directions.  Incorporeal unless I spend Intellect points |
+| Disguise<br>(Grey NY Ability) | Can alter voice, hair, mannerisms to look like someone else |
