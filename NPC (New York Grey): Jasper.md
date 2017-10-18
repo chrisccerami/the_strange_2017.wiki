@@ -1,0 +1,1 @@
+Jasper is a burnout shopkeeper who runs a bootleg DVD and import electronics store in the Lower East Side of New York Grey. He mostly sells junk, but did happen to be the one to sell the Portal Projector to Duncan. He got the projector from Marcus, a friend who frequently procures more obscure items for sale.

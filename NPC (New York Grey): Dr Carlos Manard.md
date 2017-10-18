@@ -1,0 +1,1 @@
+Dr. Carlos Manard is a brilliant inventor and an expert in Grey technology. He is also a member of the Green Hills Society, and provides weapons and other equipment that he has reverse engineered from Grey tech, like MASER guns and the defense systems around the GHS's hideout. He is also the creator of the robotic dog Lobo.
