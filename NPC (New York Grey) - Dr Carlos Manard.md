@@ -1,1 +1,3 @@
 Dr. Carlos Manard is a brilliant inventor and an expert in Grey technology. He is also a member of the Green Hills Society, and provides weapons and other equipment that he has reverse engineered from Grey tech, like MASER guns and the defense systems around the GHS's hideout. He is also the creator of the robotic dog Lobo.
+
+On the day of the Karum's assault on the Mothership, Dr. Carlos Manard revealed himself to actually be a Grey named Manny, who felt guilt about Grey treatment of humanity and wanted to lend his technical expertise to the Green Hills Society. He wore a human suit in order to disguise his real identity and knew little about the directorate or their ultimate plans.
