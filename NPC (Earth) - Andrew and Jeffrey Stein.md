@@ -1,0 +1,1 @@
+Andrew and Jeffrey Stein were the final two victims of the flagellatus demon that escaped from the Purgatory recursion into Earth Prime's Seattle through the wardrobe of the Count of Dragenesti. Andrew was killed in the attack, but Jeffrey survived and questioned by agents of the Estate while in intensive care, describing the creature that had attacked them.
