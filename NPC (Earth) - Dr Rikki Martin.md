@@ -1,0 +1,1 @@
+Dr. Rikki Martin was a medical examiner from Earth Prime's Seattle Police Department. She had performed the autopsies of the murder victims of the flagellatus demon that escaped from the Purgatory recursion through the Dragenesti wardrobe.

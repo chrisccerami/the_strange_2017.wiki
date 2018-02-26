@@ -1,0 +1,1 @@
+Bob Elgan was a homeless man in Earth Prime's Seattle and the first victim of the flagellatus demon that escaped from the Purgatory recursion through the Dragenesti wardrobe. His remains were partially eaten by the creature and he had a large goiter on his neck that seemed related to the attack.
